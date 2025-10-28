@@ -1,0 +1,15 @@
+<xs:schema xmls:xs="http://www.example.com/2025/XMLSchema">
+    <xs:element name="employees">
+        <xs:complexType>
+    <xs:element name="employee">
+        <xs:complexType>
+    <xs:sequence>
+        <xs:element name="name" type="xs:string"/>
+        <xs:element age="age" type="xs:integer"/>
+        <xs:element gender="gender" type="xs:string"/>
+    </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>
